@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertidor de Divisas</title>
+    <link rel="stylesheet" href="css/miStyle.css">
+</head>
+<body>
+
+<header>
+    <h1>Convertidor de Divisas</h1>
+    <p>Convierte la moneda que desees a la tuya</p>
+</header>
+
+<main class="container">
+    <section class="formulario">
+        <form id="forma">
+            <label for="importe">Importe en pesos mexicanos (MXN):</label>
+            <input type="number" id="importe" placeholder="Ejem: 10000" required>
+
+            <select id="divisas">
+                <option value="">Selecciona una divisa</option>
+                <option value="USD">USD - Dólares</option>
+                <option value="EUR">EUR - Euros</option>
+                <option value="CAD">CAD - Canadiense</option>
+                <option value="ARS">ARS - Argentino</option>
+            </select>
+
+            <input type="submit" value="Convertir">
+        </form>
+    </section>
+
+    <section class="resultado">
+        <h2>Resultado</h2>
+        <p id="resumen"></p>
+    </section>
+
+    <a href="index2.html"><input type="button" value="Dirigir a Calculadora IMC"></a>
+
+</main>
+
+<script src="js/miscript.js"></script>
+</body>
+</html>
